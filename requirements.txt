@@ -1,0 +1,24 @@
+torch>=1.9.0
+torchvision>=0.10.0
+transformers>=4.15.0
+opencv-python>=4.5.0
+numpy>=1.21.0
+matplotlib>=3.5.0
+scipy>=1.7.0
+pillow>=8.3.0
+scikit-learn>=1.0.0
+tqdm>=4.62.0
+tensorboard>=2.7.0
+pytest>=6.2.0
+black>=21.5.0
+flake8>=3.9.0
+
+# ROS dependencies (for real robot deployment)
+# rospkg>=1.3.0
+# rospy>=1.15.0
+# sensor_msgs>=1.12.0
+# geometry_msgs>=1.12.0
+
+# SLAM libraries (optional, for advanced integration)
+# g2o-python>=0.0.1
+# pangolin>=0.6
